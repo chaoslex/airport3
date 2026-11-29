@@ -1,0 +1,750 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: NiREvil-355
+  type: wireguard
+  server: 8.6.112.242
+  port: 2506
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  mtu: 1300
+  private-key: 2PdIoQgtmQ11bJCJey7+EcIw05fiNwSz8Z60DcXw/Xc=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil40 2
+  type: wireguard
+  server: 162.159.192.2
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: EHGSBx1fPk0GR1lV8jirQcOOAvBEScCwPdbWh6DVDHA=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 129
+  - 202
+  - 80
+  udp: true
+- name: CN_2|2.5MB/s
+  type: wireguard
+  server: 8.6.112.251
+  port: 1387
+  ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:87d9:118e:a4cc:8d4d:f827/128
+  mtu: 1280
+  private-key: x54c2sqnoNG/zWZxtShcWQqc9qMbPrp0bZw1TehnbaY=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-232
+  type: wireguard
+  server: 8.6.112.4
+  port: 1701
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8f64:44b8:2d19:7414:c85d
+  mtu: 1300
+  private-key: qPRoIW5eSpEQ095RNe5+QfKB6HkiTuGKzw/lT0uq1Fc=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-54
+  type: wireguard
+  server: 188.114.97.82
+  port: 2408
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827
+  mtu: 1300
+  private-key: iFMujOH5h15t6kCXaJ0VZjCHoCudBdw3jzttAxz100c=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 218
+  - 182
+  - 41
+  udp: true
+- name: REvil13
+  type: wireguard
+  server: 162.159.192.4
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: MMIAEEN6DJ5RkqrMExvaddIDLamcjINnkz5Q78JNpUk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 97
+  - 108
+  - 60
+  udp: true
+- name: REvil69 2
+  type: wireguard
+  server: 162.159.192.1
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: kPHu3NuyH/jqGQuaW7f/3jXpbM5Wr+SG7A3PK7EW7Eo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 235
+  - 219
+  - 112
+  udp: true
+- name: NiREvil-348
+  type: wireguard
+  server: 8.6.112.31
+  port: 864
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:89ea:54ac:e9c9:a135:8282
+  mtu: 1300
+  private-key: aDBP9eNTCGWXCkNTqoAV7vDhG/szBedF6zZeKM0NTGY=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-420
+  type: wireguard
+  server: 8.6.112.40
+  port: 859
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8c7a:478e:acc0:4910:4c86
+  mtu: 1300
+  private-key: mL/y7LLCBHMza5TgIOjz6hJ4NRVZip3wzlAyU5xi7Hk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil22
+  type: wireguard
+  server: 162.159.192.7
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: WJfqqjoH5DazwGgdcrw9RPIhqhUKmz9nLlSvYppEk1Q=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 79
+  - 182
+  - 87
+  udp: true
+- name: REvil5
+  type: wireguard
+  server: 162.159.192.1
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: 6Ir8Vs4Hb2rbCeHnMsqZAhAHqnFVqs0NaoFdgTYI00g=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 231
+  - 240
+  - 58
+  udp: true
+- name: REvil68
+  type: wireguard
+  server: 162.159.192.6
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: iHmpbPAWm1x6R3cX6WkVB+rla1bnVRE3sEEPRno3WW8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 137
+  - 41
+  - 130
+  udp: true
+- name: REvil80 2
+  type: wireguard
+  server: 162.159.192.1
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: uG40fVZwSiH3iFbeGYdS8VmSNpoIskDaKz9RpZm7Klg=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 104
+  - 190
+  - 17
+  udp: true
+- name: NiREvil-399
+  type: wireguard
+  server: 8.6.112.34
+  port: 1843
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8212:4268:ff10:5fd:759c
+  mtu: 1300
+  private-key: 6DNxutMVuqhyV0HXlG20gw9kY7gzJ0Ny2eS6oi3knWw=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil45
+  type: wireguard
+  server: 162.159.192.2
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: gGIbE6/NEAmU+pibYA5FwBf9v/Fn0zhcF8uJxM4dbWA=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 8
+  - 86
+  - 145
+  udp: true
+- name: REvil56
+  type: wireguard
+  server: 162.159.192.4
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: sG3hYvD7bh72fCgK6Xiv6907Y97xc8XdGb1YuoEULWs=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 11
+  - 2
+  - 247
+  udp: true
+- name: REvil59
+  type: wireguard
+  server: 162.159.192.7
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: mJ5Ue1mywvW2orynhRmG1XAyjK0vJ2f25gpuLIajklg=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 134
+  - 162
+  - 232
+  udp: true
+- name: REvil80 3
+  type: wireguard
+  server: 162.159.192.4
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: QCvuSNKfmqYIVQw4BIEX/tSSOhhN5uDpAOzTW/h4okY=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 253
+  - 111
+  - 113
+  udp: true
+- name: NiREvil-328
+  type: wireguard
+  server: 8.6.112.12
+  port: 988
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  mtu: 1300
+  private-key: 8PTB3BVod2OxOMb7KcMs4/Wg113xjKWb0wjqsHpsOlk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-359
+  type: wireguard
+  server: 8.6.112.143
+  port: 5279
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8c52:a9f0:d900:35b0:3ee2
+  mtu: 1300
+  private-key: gAfe0s9kFz0uJaYeQQTFmHOx/eAXVaSe9x7tFYUhgHo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-383
+  type: wireguard
+  server: 8.6.112.5
+  port: 4233
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  mtu: 1300
+  private-key: 8PTB3BVod2OxOMb7KcMs4/Wg113xjKWb0wjqsHpsOlk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-408
+  type: wireguard
+  server: 8.6.112.81
+  port: 946
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8e60:2386:e8af:d72:c6b3
+  mtu: 1300
+  private-key: +FBHCGKyiqvaaB2Mea467P3y1yxMupTYVmknpZ05UEE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil40
+  type: wireguard
+  server: 162.159.192.3
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: qNfVb73svP7n9h9Zrl+zcSog7zc5E7GYMJ7KMer3GU4=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 13
+  - 60
+  - 56
+  udp: true
+- name: REvil44
+  type: wireguard
+  server: 162.159.192.1
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: KAaJEux0uUKUIWvbOO2SqHXRZ2q+7SmeYDpPL8U50X4=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 239
+  - 39
+  - 240
+  udp: true
+- name: REvil11
+  type: wireguard
+  server: 162.159.192.1
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: GINuZfAPclEIlMr/fUd9odnKdFGFBiXSk7NJBNbuklk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 242
+  - 2
+  - 113
+  udp: true
+- name: REvil60
+  type: wireguard
+  server: 162.159.192.6
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: IKnKTTYInPHdx82qyY8SCskH2/5Vv06CsIxcjuOGJkM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 221
+  - 190
+  - 11
+  udp: true
+- name: '[310.2ms +/-0ms] 4Kian-e475c7ba97'
+  type: ss
+  server: 15.204.246.111
+  port: 5498
+  cipher: aes-256-gcm
+  password: lGqs95QkFHo2NV
+  udp: true
+- name: NiREvil-278
+  type: wireguard
+  server: 8.6.112.205
+  port: 4177
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:824d:ae62:b239:c6:7237
+  mtu: 1300
+  private-key: 0P/0O6R36FYHKoJlKa2rgK1S+FTsB7fn90MTx5/Sy3g=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil61 2
+  type: wireguard
+  server: 162.159.192.2
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: GH+iacBSS3dDBZxBfG6X6BmfWw87rSEuV4tVMtlF9F8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 191
+  - 14
+  - 36
+  udp: true
+- name: REvil9 2
+  type: wireguard
+  server: 162.159.192.6
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: sHw0+Bc3u8+AKgwM3eTYDc9GMEp7w9bO88DbNfbvv0k=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 240
+  - 172
+  - 202
+  udp: true
+- name: '[327.1ms +/-0ms] 4Nika-cfdabfa5bc'
+  type: ss
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+  udp: true
+- name: CN_1|1.8MB/s
+  type: wireguard
+  server: 8.6.112.23
+  port: 928
+  ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-283
+  type: wireguard
+  server: 8.6.112.240
+  port: 3581
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8e49:b523:9753:45c5:441d
+  mtu: 1300
+  private-key: IA5Owzj16/okG7n8/Kw4KJm7Q0b8l40PUHsHsSEvcEU=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil55
+  type: wireguard
+  server: 162.159.192.1
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: QN9e//MZcXBdaz7vDo7hX6tY5xh2yFzlActftLGlA10=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 255
+  - 89
+  - 117
+  udp: true
+- name: REvil72
+  type: wireguard
+  server: 162.159.192.2
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: gN1SRG1u9ZLjZ6H58/FQTnOaRNFSDQa/bw/+1msjsnQ=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 39
+  - 2
+  - 44
+  udp: true
+- name: REvil80
+  type: wireguard
+  server: 162.159.192.4
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: 2J8i+HUAm6X/y1pXRGTpcgEVXqxnvCaZkBM10dZqulo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 110
+  - 75
+  - 228
+  udp: true
+- name: '[397.8ms +/-1ms]'
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: '[498.5ms +/-41ms] @i10VPN⁶'
+  type: ss
+  server: 15.204.233.41
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 🇺🇸 US-15.204.233.41-0179
+  type: ss
+  server: 15.204.233.41
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇺🇸 US-15.204.246.108-0168
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: REvil35
+  type: wireguard
+  server: 162.159.192.6
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: gPPwwNTGa90xhCIhIVaSQ/oYxqohqjKJ6q1oVib3yko=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 80
+  - 59
+  - 40
+  udp: true
+- name: REvil46
+  type: wireguard
+  server: 162.159.192.3
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: QLIFVbaXkWPnYHbWQmneqnOomF+j4dJ/Cl031wwQDWs=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 103
+  - 158
+  - 21
+  udp: true
+- name: '[393.4ms +/-1ms] @VPsave'
+  type: ss
+  server: 15.204.246.132
+  port: 7307
+  cipher: aes-256-gcm
+  password: FoOiGlkAA9yPEGP
+  udp: true
+- name: NiREvil-470
+  type: wireguard
+  server: 8.6.112.233
+  port: 1018
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8c72:29fb:e737:ff54:d3e8
+  mtu: 1300
+  private-key: aBNy8BbrTCIUuJVzfwg524p3DTyQwCiYo9daJ4DxqmY=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil29 3
+  type: wireguard
+  server: 162.159.192.2
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: IP1TknhvTPUGjIMlfgwRm8bKha5D2bhLztS/AY8dckY=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 148
+  - 49
+  - 160
+  udp: true
+- name: REvil67
+  type: wireguard
+  server: 162.159.192.7
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: 0Jhy3IB7KIO0KyTAZxkGeICWykm7a3eA+LmbcFC3lEk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 168
+  - 88
+  - 210
+  udp: true
+- name: '[409.1ms +/-2ms] @vpnsal'
+  type: ss
+  server: 15.204.246.107
+  port: 8888
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  udp: true
+- name: REvil35 2
+  type: wireguard
+  server: 162.159.192.2
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: iNFRmbzA1VHR2/XFY+JBtoVEUXnsTJfoZQ2gxggQA0k=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 31
+  - 47
+  - 12
+  udp: true
+- name: '[256.2ms +/-0ms] http-172.64.69.89'
+  type: http
+  server: 172.64.69.89
+  port: 443
+  skip-cert-verify: true
+  tls: true
+- name: 🇺🇸 US-37.19.198.236-0065
+  type: ss
+  server: 37.19.198.236
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - NiREvil-355
+  - REvil40 2
+  - CN_2|2.5MB/s
+  - NiREvil-232
+  - NiREvil-54
+  - REvil13
+  - REvil69 2
+  - NiREvil-348
+  - NiREvil-420
+  - REvil22
+  - REvil5
+  - REvil68
+  - REvil80 2
+  - NiREvil-399
+  - REvil45
+  - REvil56
+  - REvil59
+  - REvil80 3
+  - NiREvil-328
+  - NiREvil-359
+  - NiREvil-383
+  - NiREvil-408
+  - REvil40
+  - REvil44
+  - REvil11
+  - REvil60
+  - '[310.2ms +/-0ms] 4Kian-e475c7ba97'
+  - NiREvil-278
+  - REvil61 2
+  - REvil9 2
+  - '[327.1ms +/-0ms] 4Nika-cfdabfa5bc'
+  - CN_1|1.8MB/s
+  - NiREvil-283
+  - REvil55
+  - REvil72
+  - REvil80
+  - '[397.8ms +/-1ms]'
+  - '[498.5ms +/-41ms] @i10VPN⁶'
+  - 🇺🇸 US-15.204.233.41-0179
+  - 🇺🇸 US-15.204.246.108-0168
+  - REvil35
+  - REvil46
+  - '[393.4ms +/-1ms] @VPsave'
+  - NiREvil-470
+  - REvil29 3
+  - REvil67
+  - '[409.1ms +/-2ms] @vpnsal'
+  - REvil35 2
+  - '[256.2ms +/-0ms] http-172.64.69.89'
+  - 🇺🇸 US-37.19.198.236-0065
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,PROXY
