@@ -1,0 +1,470 @@
+{
+  "mihomo_version": "v1.19.34",
+  "target": "https://www.gstatic.com/generate_204",
+  "timeout_ms": 5000,
+  "input_count": 15434,
+  "mihomo_unloaded_count": 0,
+  "probe_candidate_count": 15434,
+  "first_pass_count": 885,
+  "first_failed_count": 14549,
+  "stability_shortlist": 150,
+  "stable_3_of_3": 147,
+  "selected_count": 50,
+  "median_latency_ms": {
+    "min": 21,
+    "max": 90
+  },
+  "selected": [
+    {
+      "name": "By EbraSha 469",
+      "median_ms": 21,
+      "samples_ms": [
+        18,
+        23,
+        21
+      ]
+    },
+    {
+      "name": "By EbraSha 19",
+      "median_ms": 22,
+      "samples_ms": [
+        22,
+        23,
+        21
+      ]
+    },
+    {
+      "name": "By EbraSha 22",
+      "median_ms": 26,
+      "samples_ms": [
+        25,
+        27,
+        26
+      ]
+    },
+    {
+      "name": "By EbraSha 34",
+      "median_ms": 26,
+      "samples_ms": [
+        23,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "[267.3ms +/-0ms]",
+      "median_ms": 41,
+      "samples_ms": [
+        41,
+        47,
+        40
+      ]
+    },
+    {
+      "name": "[227.7ms +/-1ms] 13669@proxy_online_net",
+      "median_ms": 42,
+      "samples_ms": [
+        38,
+        45,
+        42
+      ]
+    },
+    {
+      "name": "🇺🇸 US-216.105.168.18-0129",
+      "median_ms": 42,
+      "samples_ms": [
+        40,
+        51,
+        42
+      ]
+    },
+    {
+      "name": "🇺🇸 US-216.105.168.18-0129 2",
+      "median_ms": 45,
+      "samples_ms": [
+        38,
+        45,
+        55
+      ]
+    },
+    {
+      "name": "REvil62",
+      "median_ms": 47,
+      "samples_ms": [
+        52,
+        47,
+        38
+      ]
+    },
+    {
+      "name": "REvil31 2",
+      "median_ms": 48,
+      "samples_ms": [
+        165,
+        41,
+        48
+      ]
+    },
+    {
+      "name": "[301.7ms +/-1ms]",
+      "median_ms": 49,
+      "samples_ms": [
+        44,
+        49,
+        50
+      ]
+    },
+    {
+      "name": "🇺🇸 US-23.150.152.38-0159",
+      "median_ms": 49,
+      "samples_ms": [
+        43,
+        49,
+        49
+      ]
+    },
+    {
+      "name": "[275.0ms +/-2ms] shadowsocks-1875129452",
+      "median_ms": 50,
+      "samples_ms": [
+        50,
+        54,
+        23
+      ]
+    },
+    {
+      "name": "🇺🇸 US-173.244.56.6-0124",
+      "median_ms": 52,
+      "samples_ms": [
+        49,
+        52,
+        62
+      ]
+    },
+    {
+      "name": "NiREvil-166",
+      "median_ms": 53,
+      "samples_ms": [
+        53,
+        65,
+        47
+      ]
+    },
+    {
+      "name": "REvil22",
+      "median_ms": 53,
+      "samples_ms": [
+        54,
+        53,
+        46
+      ]
+    },
+    {
+      "name": "09 09 • сша #1 | mega vpn @vpnsmegabot",
+      "median_ms": 54,
+      "samples_ms": [
+        126,
+        49,
+        54
+      ]
+    },
+    {
+      "name": "NiREvil-293",
+      "median_ms": 54,
+      "samples_ms": [
+        109,
+        54,
+        52
+      ]
+    },
+    {
+      "name": "REvil14 2",
+      "median_ms": 54,
+      "samples_ms": [
+        54,
+        58,
+        54
+      ]
+    },
+    {
+      "name": "REvil68",
+      "median_ms": 54,
+      "samples_ms": [
+        60,
+        50,
+        54
+      ]
+    },
+    {
+      "name": "REvil93",
+      "median_ms": 54,
+      "samples_ms": [
+        161,
+        41,
+        54
+      ]
+    },
+    {
+      "name": "REvil31",
+      "median_ms": 55,
+      "samples_ms": [
+        54,
+        60,
+        55
+      ]
+    },
+    {
+      "name": "REvil15",
+      "median_ms": 56,
+      "samples_ms": [
+        56,
+        58,
+        55
+      ]
+    },
+    {
+      "name": "[305.5ms +/-14ms] 4Nika-2851c90315",
+      "median_ms": 56,
+      "samples_ms": [
+        67,
+        44,
+        56
+      ]
+    },
+    {
+      "name": "🇺🇸 US-95.215.201.18-0067",
+      "median_ms": 56,
+      "samples_ms": [
+        51,
+        68,
+        56
+      ]
+    },
+    {
+      "name": "REvil29",
+      "median_ms": 57,
+      "samples_ms": [
+        57,
+        68,
+        48
+      ]
+    },
+    {
+      "name": "[ By EbraSha ] 204",
+      "median_ms": 57,
+      "samples_ms": [
+        49,
+        57,
+        58
+      ]
+    },
+    {
+      "name": "REvil73",
+      "median_ms": 59,
+      "samples_ms": [
+        56,
+        59,
+        70
+      ]
+    },
+    {
+      "name": "[296.2ms +/-1ms] http-138.199.35.200",
+      "median_ms": 60,
+      "samples_ms": [
+        59,
+        63,
+        60
+      ]
+    },
+    {
+      "name": "b2n.ir/v2ray-configs 62",
+      "median_ms": 62,
+      "samples_ms": [
+        47,
+        71,
+        62
+      ]
+    },
+    {
+      "name": "NiREvil-215",
+      "median_ms": 64,
+      "samples_ms": [
+        73,
+        63,
+        64
+      ]
+    },
+    {
+      "name": "[369.5ms +/-37ms] 4Sarina-5e5493a61d",
+      "median_ms": 64,
+      "samples_ms": [
+        141,
+        64,
+        59
+      ]
+    },
+    {
+      "name": "[277.4ms +/-0ms] shadowsocks-1827146667",
+      "median_ms": 66,
+      "samples_ms": [
+        51,
+        69,
+        66
+      ]
+    },
+    {
+      "name": "🇺🇸 US-173.244.56.9-0125",
+      "median_ms": 66,
+      "samples_ms": [
+        52,
+        66,
+        68
+      ]
+    },
+    {
+      "name": "NiREvil-466",
+      "median_ms": 69,
+      "samples_ms": [
+        69,
+        69,
+        67
+      ]
+    },
+    {
+      "name": "[362.9ms +/-1ms] http-138.199.35.219",
+      "median_ms": 69,
+      "samples_ms": [
+        62,
+        74,
+        69
+      ]
+    },
+    {
+      "name": "REvil69 2",
+      "median_ms": 70,
+      "samples_ms": [
+        131,
+        52,
+        70
+      ]
+    },
+    {
+      "name": "[266.2ms +/-2ms] http-38.95.111.226",
+      "median_ms": 70,
+      "samples_ms": [
+        61,
+        70,
+        70
+      ]
+    },
+    {
+      "name": "[289.0ms +/-2ms] http-172.64.69.89",
+      "median_ms": 71,
+      "samples_ms": [
+        64,
+        73,
+        71
+      ]
+    },
+    {
+      "name": "🇺🇸 US-169.197.142.68-0116",
+      "median_ms": 77,
+      "samples_ms": [
+        76,
+        89,
+        77
+      ]
+    },
+    {
+      "name": "[527.1ms +/-0ms] 4Jadi-4c6ec1659b",
+      "median_ms": 78,
+      "samples_ms": [
+        78,
+        78,
+        74
+      ]
+    },
+    {
+      "name": "[212.7ms +/-60ms] hysteria2-1853166912",
+      "median_ms": 83,
+      "samples_ms": [
+        158,
+        83,
+        80
+      ]
+    },
+    {
+      "name": "🇺🇸 美国 | USA #9",
+      "median_ms": 84,
+      "samples_ms": [
+        84,
+        83,
+        89
+      ]
+    },
+    {
+      "name": "By EbraSha 162",
+      "median_ms": 85,
+      "samples_ms": [
+        85,
+        89,
+        82
+      ]
+    },
+    {
+      "name": "By EbraSha 6",
+      "median_ms": 87,
+      "samples_ms": [
+        80,
+        87,
+        123
+      ]
+    },
+    {
+      "name": "[781.3ms +/-2ms]",
+      "median_ms": 88,
+      "samples_ms": [
+        72,
+        4003,
+        88
+      ]
+    },
+    {
+      "name": "🇺🇸 US-156.146.38.168-0104",
+      "median_ms": 88,
+      "samples_ms": [
+        88,
+        100,
+        88
+      ]
+    },
+    {
+      "name": "🇺🇸 US-156.146.38.169-0103",
+      "median_ms": 88,
+      "samples_ms": [
+        87,
+        102,
+        88
+      ]
+    },
+    {
+      "name": "🇺🇸 US-156.146.38.170-0117",
+      "median_ms": 88,
+      "samples_ms": [
+        88,
+        100,
+        86
+      ]
+    },
+    {
+      "name": "t.me/OutlineVpnOfficial 3",
+      "median_ms": 90,
+      "samples_ms": [
+        83,
+        103,
+        90
+      ]
+    }
+  ],
+  "elapsed_seconds": 294.9
+}
