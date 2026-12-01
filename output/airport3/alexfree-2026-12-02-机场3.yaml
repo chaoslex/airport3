@@ -1,0 +1,671 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: shadowsocks-1875129452
+  type: ss
+  server: 95.215.201.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US | @Raydikalx | 2667
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  ws-opts:
+    path: /cctv13.m3u8
+- name: By EbraSha 68
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  alterId: 0
+  cipher: auto
+  network: ws
+  udp: true
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  ws-opts:
+    headers:
+      Host: 129.146.77.248
+    path: /cctv13.m3u8
+- name: hysteria2-2078387527
+  type: hysteria2
+  server: 64.32.13.230
+  port: 443
+  password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
+  skip-cert-verify: true
+  sni: d758db8f-tmeqo0-0-1jcwu.los.hyhuawei.com
+- name: hysteria2-2078387498
+  type: hysteria2
+  server: 64.32.13.230
+  port: 443
+  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
+  skip-cert-verify: true
+  sni: 0a2298d1-tm3mo0-0-1rfon.los.hyhuawei.com
+- name: 🇺🇸 美国 01 2
+  type: ss
+  server: 108.181.9.202
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: shadowsocks-1870576345
+  type: ss
+  server: 79.110.54.250
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: hysteria2-2053997302
+  type: hysteria2
+  server: 198.44.36.240
+  port: 8443
+  password: 97e99310d966833f89199f717278256d
+  skip-cert-verify: true
+  sni: www.bing.com
+- name: hysteria2-2078387490
+  type: hysteria2
+  server: 64.32.13.230
+  port: 443
+  password: d095ecc6-7b69-11eb-b77b-f23c913c8d2b
+  skip-cert-verify: true
+  sni: ac8140ad-tmm5c0-tvk1qn-19les.los.hyhuawei.com
+- name: REvil25
+  type: wireguard
+  server: 162.159.192.5
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: +MsibTXXhNxwHMxAf4ar6vom/0NE3UOW2xbT6sV9ck4=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 76
+  - 114
+  - 121
+  udp: true
+- name: shadowsocks-1827962976
+  type: ss
+  server: 107.151.182.197
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇺🇸 美国 01
+  type: ss
+  server: 108.181.9.202
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+  udp: true
+- name: shadowsocks-1827963043
+  type: ss
+  server: 107.151.182.253
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: hysteria2-2072176288
+  type: hysteria2
+  server: 38.76.150.108
+  port: 36712
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  skip-cert-verify: true
+  sni: 'off'
+- name: NiREvil-31
+  type: wireguard
+  server: 8.34.70.248
+  port: 3476
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8ead:3847:92dd:ad1f:e7d
+  mtu: 1280
+  private-key: 6JAZtzBETGDcm9f+7/XQbG7eZNE3jglhTlQS2HdwllM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 146
+  - 141
+  - 177
+  udp: true
+- name: vless-2074046704
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  client-fingerprint: random
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  servername: www.cloudflare.com
+  tls: true
+  udp: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+- name: REvil63
+  type: wireguard
+  server: 162.159.192.2
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: 0LziGZNOeGZqEB2vAY7H6tbSRbPcMISmGrJTGVNE3k8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 186
+  - 138
+  - 39
+  udp: true
+- name: REvil85 2
+  type: wireguard
+  server: 162.159.192.4
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: uEbtZfCkN2Nper16I5GmUfg4YYFjt6w+OKWxDU4+bFU=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 151
+  - 79
+  - 6
+  udp: true
+- name: REvil30
+  type: wireguard
+  server: 162.159.192.7
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: CNzgAIcMN0xzS3sJzxsvspBFGJXS3E1yAo0Z9SKV834=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 241
+  - 64
+  - 236
+  udp: true
+- name: REvil75
+  type: wireguard
+  server: 162.159.192.2
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: EHGSBx1fPk0GR1lV8jirQcOOAvBEScCwPdbWh6DVDHA=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 129
+  - 202
+  - 80
+  udp: true
+- name: REvil28 2
+  type: wireguard
+  server: 8.6.112.194
+  port: 864
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827
+  mtu: 1280
+  persistent-keepalive: 25
+  private-key: IKnKTTYInPHdx82qyY8SCskH2/5Vv06CsIxcjuOGJkM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 221
+  - 190
+  - 11
+  udp: true
+- name: hysteria2-2049997487
+  type: hysteria2
+  server: 38.76.150.108
+  port: 36712
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  skip-cert-verify: true
+  sni: 38.76.150.108
+- name: vless-2073542179
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: raw
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  servername: www.cloudflare.com
+  tls: true
+  udp: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+- name: REvil51 4
+  type: wireguard
+  server: 162.159.192.1
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: MA7Swo8IhKktkyur61+8uj25F4ueq1nbHdpOqua85lE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 52
+  - 247
+  - 177
+  udp: true
+- name: REvil58
+  type: wireguard
+  server: 162.159.192.3
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: qNfVb73svP7n9h9Zrl+zcSog7zc5E7GYMJ7KMer3GU4=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 13
+  - 60
+  - 56
+  udp: true
+- name: REvil79 2
+  type: wireguard
+  server: 162.159.192.4
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: IEQVtFivf83nlgxQFvavOSEBubzr2dIcepRNs9s0mV0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 130
+  - 214
+  - 115
+  udp: true
+- name: REvil52
+  type: wireguard
+  server: 162.159.192.1
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: YCEQ5aLU6yiYs4iugJj+BOlJhtZ7JrjY5dy1fbXBYU0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 44
+  - 176
+  - 16
+  udp: true
+- name: NiREvil-50F
+  type: wireguard
+  server: 188.114.97.38
+  port: 891
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827
+  mtu: 1300
+  private-key: cPbnxWuM1LyksyZAyOfsh9fIMC4PGuGSmUZWFD6Yr00=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 190
+  - 8
+  - 55
+  udp: true
+- name: REvil18 3
+  type: wireguard
+  server: 188.114.97.2
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: 8IkxuhTwdgz3t4CZojb1Cx8nkr49T5V1EI3jsfDHFH0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 132
+  - 109
+  - 165
+  udp: true
+- name: REvil51 2
+  type: wireguard
+  server: 162.159.192.3
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: WOrFA+OSIRRj229lGz+HIlc1LnjtDFuj4wOzBQYdxks=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 206
+  - 147
+  - 139
+  udp: true
+- name: REvil43 2
+  type: wireguard
+  server: 162.159.192.6
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: GO29uBKpfY6V0fakQqNxYWNjdC4lmrBFeIp2uoqoNl8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 162
+  - 2
+  - 72
+  udp: true
+- name: REvil52 4
+  type: wireguard
+  server: 162.159.192.1
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: AJKDU8KNLSrhF/5LpUkmj5LTkHa7ZFFbnUe8ITwnKVk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 157
+  - 228
+  - 156
+  udp: true
+- name: REvil66
+  type: wireguard
+  server: 162.159.192.5
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: 8HKbDrvac+XjFvIyvc5sm3sJkTBCGwHF9OseuFbr/3c=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 221
+  - 195
+  - 86
+  udp: true
+- name: vless-2064600808 2
+  type: vless
+  server: 199.7.140.201
+  port: 443
+  client-fingerprint: chrome
+  network: tcp
+  reality-opts:
+    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
+    short-id: ''
+  servername: www.cloudflare.com
+  tls: true
+  udp: true
+  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
+- name: vless-1853980343
+  type: vless
+  server: 67.209.184.133
+  port: 443
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0
+    short-id: ad09494d431b2b92
+  servername: www.bing.com
+  tls: true
+  udp: true
+  uuid: 96ebc166-565c-474f-9712-7990b55c368a
+- name: vless-2074696653
+  type: vless
+  server: 199.7.140.201
+  port: 443
+  client-fingerprint: firefox
+  network: tcp
+  reality-opts:
+    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
+  servername: www.cloudflare.com
+  tls: true
+  udp: true
+  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
+- name: vless-2074696653 2
+  type: vless
+  server: 199.7.140.201
+  port: 443
+  client-fingerprint: firefox
+  network: tcp
+  reality-opts:
+    public-key: LRAkgKlj5BPtVAGEIZfO5LvDZ5Eg91X0CBKIYhBC1jE
+    short-id: ''
+  servername: www.cloudflare.com
+  tls: true
+  udp: true
+  uuid: a52ac672-0f5f-4070-b8fd-6b5685fc8004
+- name: 🇺🇸 美国 14 2
+  type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  skip-cert-verify: true
+  tls: false
+  udp: true
+- name: vmess-2007858311 2
+  type: vmess
+  server: 23.150.152.65
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vless-2073418909
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  servername: www.cloudflare.com
+  tls: true
+  udp: true
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+- name: REvil15
+  type: wireguard
+  server: 162.159.192.6
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: IKnKTTYInPHdx82qyY8SCskH2/5Vv06CsIxcjuOGJkM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 221
+  - 190
+  - 11
+  udp: true
+- name: 🇺🇸 美国 14
+  type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: vless-1854308276
+  type: vless
+  server: 154.29.159.211
+  port: 26763
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: 9tgCHwsQFN0j6FaMsAeJN8TSD2qQFnX6JdTaEdp8TRU
+    short-id: b72b5eed
+  servername: apple.com
+  tls: true
+  udp: true
+  uuid: d3f0d021-6a98-43c1-ba26-b75bd0d145f0
+- name: REvil29
+  type: wireguard
+  server: 162.159.192.1
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: CItzlhi34lByi7hccik7tHYCP1y6cPnJylMDXaRvrEM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 171
+  - 105
+  - 152
+  udp: true
+- name: REvil40 3
+  type: wireguard
+  server: 162.159.192.1
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: aIgaJCvGI516BKCQdfiD2BZZsLbgTjzi7uk5QVEomHg=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 202
+  - 103
+  - 72
+  udp: true
+- name: vless-2075683993
+  type: vless
+  server: 67.209.184.133
+  port: 443
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: raw
+  reality-opts:
+    public-key: Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0
+    short-id: ad09494d431b2b92
+  servername: www.bing.com
+  tls: true
+  udp: true
+  uuid: 96ebc166-565c-474f-9712-7990b55c368a
+- name: vmess-1996840949
+  type: vmess
+  server: 23.150.152.65
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NiREvil-194
+  type: wireguard
+  server: 8.6.112.110
+  port: 854
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  mtu: 1300
+  private-key: wFh/joQAOjHdEkdmvvTV77lWivefHgT9cOLmmTXNCmA=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil26 4
+  type: wireguard
+  server: 162.159.192.6
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: sHw0+Bc3u8+AKgwM3eTYDc9GMEp7w9bO88DbNfbvv0k=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 240
+  - 172
+  - 202
+  udp: true
+- name: REvil44 2
+  type: wireguard
+  server: 162.159.192.2
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: UK754tk1tgwzEA/uZBUHi9jkOKwmMD2AiXrbJkrXdE8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 130
+  - 114
+  - 157
+  udp: true
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - shadowsocks-1875129452
+  - 🇺🇸 US | @Raydikalx | 2667
+  - By EbraSha 68
+  - hysteria2-2078387527
+  - hysteria2-2078387498
+  - 🇺🇸 美国 01 2
+  - shadowsocks-1870576345
+  - hysteria2-2053997302
+  - hysteria2-2078387490
+  - REvil25
+  - shadowsocks-1827962976
+  - 🇺🇸 美国 01
+  - shadowsocks-1827963043
+  - hysteria2-2072176288
+  - NiREvil-31
+  - vless-2074046704
+  - REvil63
+  - REvil85 2
+  - REvil30
+  - REvil75
+  - REvil28 2
+  - hysteria2-2049997487
+  - vless-2073542179
+  - REvil51 4
+  - REvil58
+  - REvil79 2
+  - REvil52
+  - NiREvil-50F
+  - REvil18 3
+  - REvil51 2
+  - REvil43 2
+  - REvil52 4
+  - REvil66
+  - vless-2064600808 2
+  - vless-1853980343
+  - vless-2074696653
+  - vless-2074696653 2
+  - 🇺🇸 美国 14 2
+  - vmess-2007858311 2
+  - vless-2073418909
+  - REvil15
+  - 🇺🇸 美国 14
+  - vless-1854308276
+  - REvil29
+  - REvil40 3
+  - vless-2075683993
+  - vmess-1996840949
+  - NiREvil-194
+  - REvil26 4
+  - REvil44 2
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,PROXY

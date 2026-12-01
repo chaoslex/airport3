@@ -1,0 +1,470 @@
+{
+  "mihomo_version": "v1.19.34",
+  "target": "https://www.gstatic.com/generate_204",
+  "timeout_ms": 5000,
+  "input_count": 5133,
+  "mihomo_unloaded_count": 0,
+  "probe_candidate_count": 5133,
+  "first_pass_count": 1719,
+  "first_failed_count": 3414,
+  "stability_shortlist": 150,
+  "stable_3_of_3": 149,
+  "selected_count": 50,
+  "median_latency_ms": {
+    "min": 29,
+    "max": 76
+  },
+  "selected": [
+    {
+      "name": "shadowsocks-1875129452",
+      "median_ms": 29,
+      "samples_ms": [
+        25,
+        65,
+        29
+      ]
+    },
+    {
+      "name": "🇺🇸 US | @Raydikalx | 2667",
+      "median_ms": 30,
+      "samples_ms": [
+        28,
+        32,
+        30
+      ]
+    },
+    {
+      "name": "By EbraSha 68",
+      "median_ms": 31,
+      "samples_ms": [
+        29,
+        32,
+        31
+      ]
+    },
+    {
+      "name": "hysteria2-2078387527",
+      "median_ms": 33,
+      "samples_ms": [
+        56,
+        33,
+        33
+      ]
+    },
+    {
+      "name": "hysteria2-2078387498",
+      "median_ms": 34,
+      "samples_ms": [
+        60,
+        34,
+        30
+      ]
+    },
+    {
+      "name": "🇺🇸 美国 01 2",
+      "median_ms": 43,
+      "samples_ms": [
+        42,
+        43,
+        50
+      ]
+    },
+    {
+      "name": "shadowsocks-1870576345",
+      "median_ms": 45,
+      "samples_ms": [
+        45,
+        45,
+        53
+      ]
+    },
+    {
+      "name": "hysteria2-2053997302",
+      "median_ms": 47,
+      "samples_ms": [
+        83,
+        45,
+        47
+      ]
+    },
+    {
+      "name": "hysteria2-2078387490",
+      "median_ms": 48,
+      "samples_ms": [
+        48,
+        95,
+        33
+      ]
+    },
+    {
+      "name": "REvil25",
+      "median_ms": 49,
+      "samples_ms": [
+        57,
+        43,
+        49
+      ]
+    },
+    {
+      "name": "shadowsocks-1827962976",
+      "median_ms": 52,
+      "samples_ms": [
+        52,
+        72,
+        52
+      ]
+    },
+    {
+      "name": "🇺🇸 美国 01",
+      "median_ms": 53,
+      "samples_ms": [
+        51,
+        64,
+        53
+      ]
+    },
+    {
+      "name": "shadowsocks-1827963043",
+      "median_ms": 54,
+      "samples_ms": [
+        53,
+        55,
+        54
+      ]
+    },
+    {
+      "name": "hysteria2-2072176288",
+      "median_ms": 56,
+      "samples_ms": [
+        73,
+        41,
+        56
+      ]
+    },
+    {
+      "name": "NiREvil-31",
+      "median_ms": 57,
+      "samples_ms": [
+        72,
+        57,
+        51
+      ]
+    },
+    {
+      "name": "vless-2074046704",
+      "median_ms": 59,
+      "samples_ms": [
+        58,
+        93,
+        59
+      ]
+    },
+    {
+      "name": "REvil63",
+      "median_ms": 61,
+      "samples_ms": [
+        107,
+        61,
+        59
+      ]
+    },
+    {
+      "name": "REvil85 2",
+      "median_ms": 62,
+      "samples_ms": [
+        91,
+        62,
+        61
+      ]
+    },
+    {
+      "name": "REvil30",
+      "median_ms": 63,
+      "samples_ms": [
+        64,
+        63,
+        48
+      ]
+    },
+    {
+      "name": "REvil75",
+      "median_ms": 63,
+      "samples_ms": [
+        64,
+        63,
+        56
+      ]
+    },
+    {
+      "name": "REvil28 2",
+      "median_ms": 64,
+      "samples_ms": [
+        64,
+        72,
+        52
+      ]
+    },
+    {
+      "name": "hysteria2-2049997487",
+      "median_ms": 64,
+      "samples_ms": [
+        64,
+        69,
+        42
+      ]
+    },
+    {
+      "name": "vless-2073542179",
+      "median_ms": 64,
+      "samples_ms": [
+        63,
+        92,
+        64
+      ]
+    },
+    {
+      "name": "REvil51 4",
+      "median_ms": 65,
+      "samples_ms": [
+        70,
+        65,
+        49
+      ]
+    },
+    {
+      "name": "REvil58",
+      "median_ms": 65,
+      "samples_ms": [
+        62,
+        74,
+        65
+      ]
+    },
+    {
+      "name": "REvil79 2",
+      "median_ms": 65,
+      "samples_ms": [
+        85,
+        59,
+        65
+      ]
+    },
+    {
+      "name": "REvil52",
+      "median_ms": 66,
+      "samples_ms": [
+        66,
+        67,
+        63
+      ]
+    },
+    {
+      "name": "NiREvil-50F",
+      "median_ms": 67,
+      "samples_ms": [
+        67,
+        69,
+        55
+      ]
+    },
+    {
+      "name": "REvil18 3",
+      "median_ms": 67,
+      "samples_ms": [
+        60,
+        67,
+        85
+      ]
+    },
+    {
+      "name": "REvil51 2",
+      "median_ms": 68,
+      "samples_ms": [
+        94,
+        68,
+        66
+      ]
+    },
+    {
+      "name": "REvil43 2",
+      "median_ms": 69,
+      "samples_ms": [
+        99,
+        69,
+        53
+      ]
+    },
+    {
+      "name": "REvil52 4",
+      "median_ms": 69,
+      "samples_ms": [
+        64,
+        73,
+        69
+      ]
+    },
+    {
+      "name": "REvil66",
+      "median_ms": 69,
+      "samples_ms": [
+        69,
+        83,
+        58
+      ]
+    },
+    {
+      "name": "vless-2064600808 2",
+      "median_ms": 69,
+      "samples_ms": [
+        69,
+        69,
+        883
+      ]
+    },
+    {
+      "name": "vless-1853980343",
+      "median_ms": 70,
+      "samples_ms": [
+        61,
+        91,
+        70
+      ]
+    },
+    {
+      "name": "vless-2074696653",
+      "median_ms": 70,
+      "samples_ms": [
+        65,
+        70,
+        884
+      ]
+    },
+    {
+      "name": "vless-2074696653 2",
+      "median_ms": 70,
+      "samples_ms": [
+        69,
+        70,
+        885
+      ]
+    },
+    {
+      "name": "🇺🇸 美国 14 2",
+      "median_ms": 70,
+      "samples_ms": [
+        50,
+        70,
+        1435
+      ]
+    },
+    {
+      "name": "vmess-2007858311 2",
+      "median_ms": 71,
+      "samples_ms": [
+        59,
+        71,
+        86
+      ]
+    },
+    {
+      "name": "vless-2073418909",
+      "median_ms": 72,
+      "samples_ms": [
+        61,
+        73,
+        72
+      ]
+    },
+    {
+      "name": "REvil15",
+      "median_ms": 73,
+      "samples_ms": [
+        73,
+        62,
+        84
+      ]
+    },
+    {
+      "name": "🇺🇸 美国 14",
+      "median_ms": 73,
+      "samples_ms": [
+        53,
+        73,
+        1407
+      ]
+    },
+    {
+      "name": "vless-1854308276",
+      "median_ms": 74,
+      "samples_ms": [
+        58,
+        77,
+        74
+      ]
+    },
+    {
+      "name": "REvil29",
+      "median_ms": 75,
+      "samples_ms": [
+        103,
+        75,
+        58
+      ]
+    },
+    {
+      "name": "REvil40 3",
+      "median_ms": 75,
+      "samples_ms": [
+        84,
+        75,
+        56
+      ]
+    },
+    {
+      "name": "vless-2075683993",
+      "median_ms": 75,
+      "samples_ms": [
+        68,
+        83,
+        75
+      ]
+    },
+    {
+      "name": "vmess-1996840949",
+      "median_ms": 75,
+      "samples_ms": [
+        75,
+        65,
+        93
+      ]
+    },
+    {
+      "name": "NiREvil-194",
+      "median_ms": 76,
+      "samples_ms": [
+        97,
+        76,
+        62
+      ]
+    },
+    {
+      "name": "REvil26 4",
+      "median_ms": 76,
+      "samples_ms": [
+        76,
+        63,
+        79
+      ]
+    },
+    {
+      "name": "REvil44 2",
+      "median_ms": 76,
+      "samples_ms": [
+        76,
+        78,
+        68
+      ]
+    }
+  ],
+  "elapsed_seconds": 89.6
+}
