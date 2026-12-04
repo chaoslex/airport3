@@ -1,0 +1,829 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: NiREvil-50
+  type: wireguard
+  server: 162.159.195.202
+  port: 955
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:871b:f634:a8f1:91dd:c6ab
+  mtu: 1280
+  private-key: COmlMAxu5odlNkqSKBKu6aClkaD/ojtDvXfA40trPVM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 128
+  - 245
+  - 143
+  udp: true
+- name: NiREvil-304
+  type: wireguard
+  server: 8.6.112.2
+  port: 4500
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  mtu: 1300
+  private-key: 8PTB3BVod2OxOMb7KcMs4/Wg113xjKWb0wjqsHpsOlk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-9 2
+  type: wireguard
+  server: 188.114.96.122
+  port: 7156
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:87dc:43e1:d06a:5b6c:a601
+  mtu: 1280
+  private-key: kHeYJ5CakzTU3F/hfcOcC6l5zw1ZRNl2WCzo0fZr5ng=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 96
+  - 30
+  - 41
+  udp: true
+- name: vmess-2002128061 2
+  type: vmess
+  server: 162.251.60.97
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NiREvil-28
+  type: wireguard
+  server: 8.6.112.93
+  port: 3854
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8ead:3847:92dd:ad1f:e7d
+  mtu: 1280
+  private-key: 6JAZtzBETGDcm9f+7/XQbG7eZNE3jglhTlQS2HdwllM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 146
+  - 141
+  - 177
+  udp: true
+- name: NiREvil-34
+  type: wireguard
+  server: 188.114.96.120
+  port: 934
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8ead:3847:92dd:ad1f:e7d
+  mtu: 1280
+  private-key: 6JAZtzBETGDcm9f+7/XQbG7eZNE3jglhTlQS2HdwllM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 146
+  - 141
+  - 177
+  udp: true
+- name: NiREvil-39
+  type: wireguard
+  server: 188.114.97.115
+  port: 8742
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:871b:f634:a8f1:91dd:c6ab
+  mtu: 1280
+  private-key: COmlMAxu5odlNkqSKBKu6aClkaD/ojtDvXfA40trPVM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 128
+  - 245
+  - 143
+  udp: true
+- name: NiREvil-424
+  type: wireguard
+  server: 8.6.112.180
+  port: 903
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:84be:8870:347:46ae:c22c
+  mtu: 1300
+  private-key: WCVqE66K1I3F6XbcUrd1vLU04z7L5OB+JpazfAiMKFY=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: vmess-1973548004 2
+  type: vmess
+  server: 162.251.60.97
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: shadowsocks-1957196928
+  type: ss
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959023489
+  type: ss
+  server: 67.220.73.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: shadowsocks-1959069397
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: vmess-2078106132 2
+  type: vmess
+  server: 38.64.138.135
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: 38.64.138.135
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2071159755 2
+  type: vmess
+  server: 38.128.66.212
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NiREvil-39 2
+  type: wireguard
+  server: 8.6.112.182
+  port: 8742
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8d58:5dad:9ca7:f63c:b9e
+  mtu: 1280
+  private-key: uGdPjYv5RrhPIWiBfow+pxqUr6oyOEJmJEw1+gxyp3g=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 228
+  - 14
+  - 216
+  udp: true
+- name: vmess-1973547980
+  type: vmess
+  server: 162.251.61.46
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2005631471 2
+  type: vmess
+  server: 162.251.61.46
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: REvil59
+  type: wireguard
+  server: 162.159.192.4
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: wN1cP4YdzpwcblExZZpW1XNTRfcLPwTVLRbe0BK4Y2o=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 190
+  - 221
+  - 145
+  udp: true
+- name: vmess-2081189612
+  type: vmess
+  server: 162.251.60.97
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: REvil42
+  type: wireguard
+  server: 162.159.192.6
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: +KN4WWnVm6bZRiWcIgETzzJ2zhOmnN2h6uHbDM48jWY=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 210
+  - 100
+  - 190
+  udp: true
+- name: vmess-1957196933
+  type: vmess
+  server: 162.251.61.46
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2024750122 2
+  type: vmess
+  server: 38.128.66.249
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2094688001
+  type: vmess
+  server: 38.64.138.135
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2094688001 2
+  type: vmess
+  server: 38.64.138.135
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NiREvil-435
+  type: wireguard
+  server: 8.6.112.105
+  port: 859
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  mtu: 1300
+  private-key: 2PdIoQgtmQ11bJCJey7+EcIw05fiNwSz8Z60DcXw/Xc=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-19
+  type: wireguard
+  server: 8.6.112.207
+  port: 942
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8ac9:8c86:9c1e:edee:7934
+  mtu: 1280
+  private-key: 8JC+AMAFscQXwPUA8Ed399IF6SPXBp1JW2OLHAGCSG8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 137
+  - 124
+  - 234
+  udp: true
+- name: NiREvil-374
+  type: wireguard
+  server: 8.6.112.170
+  port: 968
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  mtu: 1300
+  private-key: 2PdIoQgtmQ11bJCJey7+EcIw05fiNwSz8Z60DcXw/Xc=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: REvil28
+  type: wireguard
+  server: 162.159.192.4
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: MO7Y3wBMgTwe1NH+t5tbw6qMmkV+0k3UHN1G9F6vkG4=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 89
+  - 91
+  - 234
+  udp: true
+- name: vmess-2005630477 2
+  type: vmess
+  server: 38.64.138.135
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NiREvil-6
+  type: wireguard
+  server: 8.6.112.160
+  port: 939
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:87dc:43e1:d06a:5b6c:a601
+  mtu: 1280
+  private-key: kHeYJ5CakzTU3F/hfcOcC6l5zw1ZRNl2WCzo0fZr5ng=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 96
+  - 30
+  - 41
+  udp: true
+- name: REvil63
+  type: wireguard
+  server: 162.159.192.4
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: MMIAEEN6DJ5RkqrMExvaddIDLamcjINnkz5Q78JNpUk=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 97
+  - 108
+  - 60
+  udp: true
+- name: NiREvil-14
+  type: wireguard
+  server: 188.114.96.24
+  port: 943
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:87dc:43e1:d06a:5b6c:a601
+  mtu: 1280
+  private-key: kHeYJ5CakzTU3F/hfcOcC6l5zw1ZRNl2WCzo0fZr5ng=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 96
+  - 30
+  - 41
+  udp: true
+- name: REvil31 2
+  type: wireguard
+  server: 162.159.192.5
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: QB+xyMCK7DvH59ditStC1knU3bhSVJfbzpgvbSj/plI=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 111
+  - 85
+  - 82
+  udp: true
+- name: vmess-2074696665
+  type: vmess
+  server: 38.64.138.187
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NiREvil-227
+  type: wireguard
+  server: 8.6.112.75
+  port: 928
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:870b:9e5e:ff75:2239:45a8
+  mtu: 1300
+  private-key: CJEpqiuYfK15dY9HLsCpgA+tnaYfBaImLqWRDkwXwms=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  udp: true
+- name: NiREvil-60
+  type: wireguard
+  server: 188.114.97.143
+  port: 3581
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827
+  mtu: 1300
+  private-key: kHqIbTiP3uGRHOdn6SOZBLm6oZgXU2Ls8KxJ97fGwnE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 166
+  - 34
+  - 66
+  udp: true
+- name: NiREvil-46
+  type: wireguard
+  server: 8.34.70.117
+  port: 8854
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8ead:3847:92dd:ad1f:e7d
+  mtu: 1280
+  private-key: 6JAZtzBETGDcm9f+7/XQbG7eZNE3jglhTlQS2HdwllM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 146
+  - 141
+  - 177
+  udp: true
+- name: NiREvil-14 2
+  type: wireguard
+  server: 188.114.97.193
+  port: 880
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8451:48b3:4efe:debf:9b5c
+  mtu: 1280
+  private-key: UDJ/4J2co+5TAsWaTb8khOfx3yvPhFLNxN9HyI3Ftkc=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 108
+  - 79
+  - 73
+  udp: true
+- name: REvil74
+  type: wireguard
+  server: 162.159.192.5
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: QA9tXp3mpp1GVAmE1wF/KAI4vT/pj6QaLaY4Lt1sXV0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 149
+  - 115
+  - 173
+  udp: true
+- name: NiREvil-33
+  type: wireguard
+  server: 188.114.97.8
+  port: 2408
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827
+  mtu: 1300
+  private-key: QA9tXp3mpp1GVAmE1wF/KAI4vT/pj6QaLaY4Lt1sXV0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 149
+  - 115
+  - 173
+  udp: true
+- name: NiREvil-4
+  type: wireguard
+  server: 188.114.97.7
+  port: 2371
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  - 208.67.222.222
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:81cf:afd6:7564:e1f3:2827
+  mtu: 1300
+  private-key: 0MJASrRa+uN+/xyXc85mJL0S6vpHfLPlnOolzmo0g24=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 191
+  - 143
+  - 132
+  udp: true
+- name: REvil72 2
+  type: wireguard
+  server: 162.159.192.6
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: AM8WNSWXUaqHrOCAAzU4Y98Ypo3QkudBRgpC6Wz1MmI=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 115
+  - 186
+  - 217
+  udp: true
+- name: NiREvil-31 2
+  type: wireguard
+  server: 188.114.97.35
+  port: 1074
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8d58:5dad:9ca7:f63c:b9e
+  mtu: 1280
+  private-key: uGdPjYv5RrhPIWiBfow+pxqUr6oyOEJmJEw1+gxyp3g=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 228
+  - 14
+  - 216
+  udp: true
+- name: REvil81
+  type: wireguard
+  server: 162.159.192.2
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: sLd5tWe8IhWTDvMbhdfEbu4+AwbAIVT3iURvlM6bc2g=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 230
+  - 149
+  - 72
+  udp: true
+- name: vmess-1957196933 2
+  type: vmess
+  server: 162.251.61.46
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-1973560028
+  type: vmess
+  server: 38.128.66.249
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NiREvil-2
+  type: wireguard
+  server: 162.159.195.200
+  port: 988
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8e89:272a:325d:a896:fca0
+  mtu: 1280
+  private-key: gBa8Ql2QL+MLbxuoLx/Ar/d4m7Bhk3pP2GwhsN4WOlE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 49
+  - 136
+  - 67
+  udp: true
+- name: REvil29
+  type: wireguard
+  server: 162.159.192.5
+  port: 500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: iIf3tSEgkvUpXAh6q1mtiXUfmcp1atnMniBnor5RB1U=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 210
+  - 188
+  - 141
+  udp: true
+- name: NiREvil-6 2
+  type: wireguard
+  server: 162.159.195.5
+  port: 1070
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8e89:272a:325d:a896:fca0
+  mtu: 1280
+  private-key: gBa8Ql2QL+MLbxuoLx/Ar/d4m7Bhk3pP2GwhsN4WOlE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 49
+  - 136
+  - 67
+  udp: true
+- name: '[openproxylist.com] 44'
+  type: vless
+  server: 195.211.98.43
+  port: 443
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
+    short-id: 9c56fddf237e8eaf
+  servername: www.cloudflare.com
+  tls: true
+  udp: true
+  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - NiREvil-50
+  - NiREvil-304
+  - NiREvil-9 2
+  - vmess-2002128061 2
+  - NiREvil-28
+  - NiREvil-34
+  - NiREvil-39
+  - NiREvil-424
+  - vmess-1973548004 2
+  - shadowsocks-1957196928
+  - shadowsocks-1959023489
+  - shadowsocks-1959069397
+  - vmess-2078106132 2
+  - vmess-2071159755 2
+  - NiREvil-39 2
+  - vmess-1973547980
+  - vmess-2005631471 2
+  - REvil59
+  - vmess-2081189612
+  - REvil42
+  - vmess-1957196933
+  - vmess-2024750122 2
+  - vmess-2094688001
+  - vmess-2094688001 2
+  - NiREvil-435
+  - NiREvil-19
+  - NiREvil-374
+  - REvil28
+  - vmess-2005630477 2
+  - NiREvil-6
+  - REvil63
+  - NiREvil-14
+  - REvil31 2
+  - vmess-2074696665
+  - NiREvil-227
+  - NiREvil-60
+  - NiREvil-46
+  - NiREvil-14 2
+  - REvil74
+  - NiREvil-33
+  - NiREvil-4
+  - REvil72 2
+  - NiREvil-31 2
+  - REvil81
+  - vmess-1957196933 2
+  - vmess-1973560028
+  - NiREvil-2
+  - REvil29
+  - NiREvil-6 2
+  - '[openproxylist.com] 44'
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,PROXY

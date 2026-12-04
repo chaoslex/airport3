@@ -1,0 +1,470 @@
+{
+  "mihomo_version": "v1.19.34",
+  "target": "https://www.gstatic.com/generate_204",
+  "timeout_ms": 5000,
+  "input_count": 4600,
+  "mihomo_unloaded_count": 0,
+  "probe_candidate_count": 4600,
+  "first_pass_count": 1603,
+  "first_failed_count": 2997,
+  "stability_shortlist": 150,
+  "stable_3_of_3": 142,
+  "selected_count": 50,
+  "median_latency_ms": {
+    "min": 24,
+    "max": 60
+  },
+  "selected": [
+    {
+      "name": "NiREvil-50",
+      "median_ms": 24,
+      "samples_ms": [
+        116,
+        23,
+        24
+      ]
+    },
+    {
+      "name": "NiREvil-304",
+      "median_ms": 28,
+      "samples_ms": [
+        113,
+        27,
+        28
+      ]
+    },
+    {
+      "name": "NiREvil-9 2",
+      "median_ms": 28,
+      "samples_ms": [
+        49,
+        26,
+        28
+      ]
+    },
+    {
+      "name": "vmess-2002128061 2",
+      "median_ms": 28,
+      "samples_ms": [
+        26,
+        28,
+        77
+      ]
+    },
+    {
+      "name": "NiREvil-28",
+      "median_ms": 31,
+      "samples_ms": [
+        43,
+        31,
+        31
+      ]
+    },
+    {
+      "name": "NiREvil-34",
+      "median_ms": 31,
+      "samples_ms": [
+        117,
+        31,
+        30
+      ]
+    },
+    {
+      "name": "NiREvil-39",
+      "median_ms": 33,
+      "samples_ms": [
+        33,
+        40,
+        25
+      ]
+    },
+    {
+      "name": "NiREvil-424",
+      "median_ms": 33,
+      "samples_ms": [
+        111,
+        26,
+        33
+      ]
+    },
+    {
+      "name": "vmess-1973548004 2",
+      "median_ms": 33,
+      "samples_ms": [
+        27,
+        49,
+        33
+      ]
+    },
+    {
+      "name": "shadowsocks-1957196928",
+      "median_ms": 34,
+      "samples_ms": [
+        20,
+        88,
+        34
+      ]
+    },
+    {
+      "name": "shadowsocks-1959023489",
+      "median_ms": 34,
+      "samples_ms": [
+        32,
+        34,
+        89
+      ]
+    },
+    {
+      "name": "shadowsocks-1959069397",
+      "median_ms": 34,
+      "samples_ms": [
+        21,
+        34,
+        80
+      ]
+    },
+    {
+      "name": "vmess-2078106132 2",
+      "median_ms": 34,
+      "samples_ms": [
+        29,
+        44,
+        34
+      ]
+    },
+    {
+      "name": "vmess-2071159755 2",
+      "median_ms": 35,
+      "samples_ms": [
+        79,
+        35,
+        31
+      ]
+    },
+    {
+      "name": "NiREvil-39 2",
+      "median_ms": 36,
+      "samples_ms": [
+        36,
+        43,
+        36
+      ]
+    },
+    {
+      "name": "vmess-1973547980",
+      "median_ms": 37,
+      "samples_ms": [
+        37,
+        1874,
+        36
+      ]
+    },
+    {
+      "name": "vmess-2005631471 2",
+      "median_ms": 38,
+      "samples_ms": [
+        35,
+        1874,
+        38
+      ]
+    },
+    {
+      "name": "REvil59",
+      "median_ms": 39,
+      "samples_ms": [
+        97,
+        38,
+        39
+      ]
+    },
+    {
+      "name": "vmess-2081189612",
+      "median_ms": 39,
+      "samples_ms": [
+        39,
+        85,
+        36
+      ]
+    },
+    {
+      "name": "REvil42",
+      "median_ms": 40,
+      "samples_ms": [
+        97,
+        38,
+        40
+      ]
+    },
+    {
+      "name": "vmess-1957196933",
+      "median_ms": 40,
+      "samples_ms": [
+        27,
+        1827,
+        40
+      ]
+    },
+    {
+      "name": "vmess-2024750122 2",
+      "median_ms": 40,
+      "samples_ms": [
+        24,
+        53,
+        40
+      ]
+    },
+    {
+      "name": "vmess-2094688001",
+      "median_ms": 40,
+      "samples_ms": [
+        36,
+        87,
+        40
+      ]
+    },
+    {
+      "name": "vmess-2094688001 2",
+      "median_ms": 40,
+      "samples_ms": [
+        40,
+        49,
+        40
+      ]
+    },
+    {
+      "name": "NiREvil-435",
+      "median_ms": 41,
+      "samples_ms": [
+        41,
+        40,
+        1158
+      ]
+    },
+    {
+      "name": "NiREvil-19",
+      "median_ms": 42,
+      "samples_ms": [
+        42,
+        99,
+        30
+      ]
+    },
+    {
+      "name": "NiREvil-374",
+      "median_ms": 42,
+      "samples_ms": [
+        99,
+        36,
+        42
+      ]
+    },
+    {
+      "name": "REvil28",
+      "median_ms": 42,
+      "samples_ms": [
+        78,
+        42,
+        39
+      ]
+    },
+    {
+      "name": "vmess-2005630477 2",
+      "median_ms": 43,
+      "samples_ms": [
+        34,
+        43,
+        93
+      ]
+    },
+    {
+      "name": "NiREvil-6",
+      "median_ms": 45,
+      "samples_ms": [
+        45,
+        34,
+        108
+      ]
+    },
+    {
+      "name": "REvil63",
+      "median_ms": 45,
+      "samples_ms": [
+        86,
+        38,
+        45
+      ]
+    },
+    {
+      "name": "NiREvil-14",
+      "median_ms": 46,
+      "samples_ms": [
+        46,
+        30,
+        120
+      ]
+    },
+    {
+      "name": "REvil31 2",
+      "median_ms": 46,
+      "samples_ms": [
+        41,
+        55,
+        46
+      ]
+    },
+    {
+      "name": "vmess-2074696665",
+      "median_ms": 46,
+      "samples_ms": [
+        35,
+        46,
+        84
+      ]
+    },
+    {
+      "name": "NiREvil-227",
+      "median_ms": 47,
+      "samples_ms": [
+        95,
+        46,
+        47
+      ]
+    },
+    {
+      "name": "NiREvil-60",
+      "median_ms": 47,
+      "samples_ms": [
+        47,
+        47,
+        113
+      ]
+    },
+    {
+      "name": "NiREvil-46",
+      "median_ms": 48,
+      "samples_ms": [
+        48,
+        34,
+        157
+      ]
+    },
+    {
+      "name": "NiREvil-14 2",
+      "median_ms": 49,
+      "samples_ms": [
+        42,
+        49,
+        102
+      ]
+    },
+    {
+      "name": "REvil74",
+      "median_ms": 49,
+      "samples_ms": [
+        59,
+        49,
+        45
+      ]
+    },
+    {
+      "name": "NiREvil-33",
+      "median_ms": 50,
+      "samples_ms": [
+        47,
+        50,
+        165
+      ]
+    },
+    {
+      "name": "NiREvil-4",
+      "median_ms": 50,
+      "samples_ms": [
+        50,
+        46,
+        116
+      ]
+    },
+    {
+      "name": "REvil72 2",
+      "median_ms": 50,
+      "samples_ms": [
+        50,
+        32,
+        152
+      ]
+    },
+    {
+      "name": "NiREvil-31 2",
+      "median_ms": 52,
+      "samples_ms": [
+        46,
+        52,
+        133
+      ]
+    },
+    {
+      "name": "REvil81",
+      "median_ms": 52,
+      "samples_ms": [
+        52,
+        38,
+        52
+      ]
+    },
+    {
+      "name": "vmess-1957196933 2",
+      "median_ms": 52,
+      "samples_ms": [
+        52,
+        1799,
+        37
+      ]
+    },
+    {
+      "name": "vmess-1973560028",
+      "median_ms": 52,
+      "samples_ms": [
+        90,
+        47,
+        52
+      ]
+    },
+    {
+      "name": "NiREvil-2",
+      "median_ms": 54,
+      "samples_ms": [
+        106,
+        54,
+        41
+      ]
+    },
+    {
+      "name": "REvil29",
+      "median_ms": 55,
+      "samples_ms": [
+        43,
+        55,
+        165
+      ]
+    },
+    {
+      "name": "NiREvil-6 2",
+      "median_ms": 60,
+      "samples_ms": [
+        60,
+        111,
+        41
+      ]
+    },
+    {
+      "name": "[openproxylist.com] 44",
+      "median_ms": 60,
+      "samples_ms": [
+        60,
+        45,
+        2129
+      ]
+    }
+  ],
+  "elapsed_seconds": 75.6
+}
