@@ -1,0 +1,541 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇸 US-45.86.51.18-0162
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US-172.111.38.72-0248
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 US-185.230.230.18-0186
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US-172.111.38.72-0234
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US-185.230.230.18-0218
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[316.7ms +/-29ms] shadowsocks-1957196934'
+  type: ss
+  server: 38.107.226.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: REvil53
+  type: wireguard
+  server: 162.159.192.6
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: EJz9sVfpI2iqpCvVK7qbiZRZu7Agx5Sy4/yr8dI5vlo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 43
+  - 51
+  - 131
+  udp: true
+- name: '[229.0ms +/-0ms] shadowsocks-1875022945'
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: REvil25 3
+  type: wireguard
+  server: 162.159.192.1
+  port: 4500
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: iI0iuVj+GnMgZ+w5MojLSBOwovnS1XhIVq7l/tnNzXE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 240
+  - 3
+  - 226
+  udp: true
+- name: hysteria2-2100109746 2
+  type: hysteria2
+  server: 47.85.173.222
+  port: 8444
+  password: self:x6uDCwbYrdqPUcmotDvuGXOi
+  skip-cert-verify: false
+  sni: vps.wannian.fun
+- name: hysteria2-2100109746
+  type: hysteria2
+  server: 47.85.173.222
+  port: 8444
+  password: self:x6uDCwbYrdqPUcmotDvuGXOi
+  sni: vps.wannian.fun
+- name: hysteria2-2099264741 2
+  type: hysteria2
+  server: vps.wannian.fun
+  port: 8444
+  password: self:x6uDCwbYrdqPUcmotDvuGXOi
+  skip-cert-verify: false
+  sni: vps.wannian.fun
+- name: vmess-1973547977
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2095953771 2
+  type: vmess
+  server: 38.107.226.5
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: raw
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-1973560036 2
+  type: vmess
+  server: 67.220.95.49
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2086636222
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[462.5ms +/-35ms] shadowsocks-2049963432'
+  type: ss
+  server: 40.160.86.43
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: vmess-1973560036
+  type: vmess
+  server: 67.220.95.49
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-1961344299 2
+  type: vmess
+  server: 38.107.226.5
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2019133964 2
+  type: vmess
+  server: 67.220.95.49
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[388.3ms +/-0ms] @i10VPN⁷'
+  type: ss
+  server: 135.148.42.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: vmess-2095953804 2
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: raw
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[356.2ms +/-0ms] @Shh_Proxy-New¹⁰'
+  type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: vmess-2095953771
+  type: vmess
+  server: 38.107.226.5
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: raw
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-1961344299
+  type: vmess
+  server: 38.107.226.5
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: vmess-2095953804
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: raw
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[301.8ms +/-3ms] http-172.64.69.89'
+  type: http
+  server: 172.64.69.89
+  port: 443
+  skip-cert-verify: true
+  tls: true
+- name: NiREvil-4
+  type: wireguard
+  server: 8.34.70.104
+  port: 5956
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:87dc:43e1:d06a:5b6c:a601
+  mtu: 1280
+  private-key: kHeYJ5CakzTU3F/hfcOcC6l5zw1ZRNl2WCzo0fZr5ng=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 96
+  - 30
+  - 41
+  udp: true
+- name: REvil69 2
+  type: wireguard
+  server: 162.159.192.7
+  port: 2408
+  ip: 172.16.0.2
+  mtu: 1280
+  persistent-keepalive: 5
+  private-key: 2FdNkyXwdlAAZ1GL66lwfoY3JcEfeaxEw367TIOdikE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 254
+  - 3
+  - 211
+  udp: true
+- name: '[272.7ms +/-33ms] shadowsocks-2072360305'
+  type: ss
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+  udp: true
+- name: vmess-2086636222 2
+  type: vmess
+  server: 172.111.38.246
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: NiREvil-42
+  type: wireguard
+  server: 188.114.97.9
+  port: 942
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2606:4700:4700::1111
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8544:e2f7:1db8:9778:7d82
+  mtu: 1280
+  private-key: OIwmqBTykKGBAQgiHVCSEjziC5ecRwPalkzAEy0UE30=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 55
+  - 251
+  - 11
+  udp: true
+- name: '[252.1ms +/-0ms] shadowsocks-2072374957'
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
+- name: 🇺🇸 US-193.151.163.18-0164
+  type: ss
+  server: 193.151.163.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[253.5ms +/-1ms] @AZARBAYJB1'
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: vless-1855695735
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  servername: www.apple.com
+  tls: true
+  udp: true
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+- name: shadowsocks-1870576149
+  type: ss
+  server: 98.98.79.198
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: vmess-1973547979 2
+  type: vmess
+  server: 142.202.48.87
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 US-138.197.89.234-2934
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+- name: 🇺🇸 US-38.91.100.39-0228
+  type: ss
+  server: 38.91.100.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 US-198.98.53.130-0283
+  type: ss
+  server: 198.98.53.130
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+- name: '[451.3ms +/-7ms] shadowsocks-2102970569'
+  type: ss
+  server: 69.10.61.54
+  port: 18854
+  cipher: aes-128-gcm
+  password: Ec3+m3PsJxJrUQ7QZ5CLC90NV634egsE
+  udp: true
+- name: vmess-2095953749
+  type: vmess
+  server: 38.91.100.16
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: raw
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[259.8ms +/-8ms] shadowsocks-1875023024'
+  type: ss
+  server: 193.151.163.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[283.0ms +/-37ms] shadowsocks-1827146529'
+  type: ss
+  server: 198.98.53.130
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: eDfN7SODQceIOmIAbtJJtK
+  udp: true
+- name: '[413.8ms +/-0ms] 4Mohsen-dbcb64efda'
+  type: vless
+  server: 172.64.88.98
+  port: 443
+  network: ws
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  ws-opts:
+    headers:
+      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome
+- name: vless-1880210958
+  type: vless
+  server: 45.138.100.248
+  port: 14430
+  network: ws
+  udp: true
+  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
+  ws-opts:
+    path: /vless
+- name: vless-2079605376
+  type: vless
+  server: 159.89.87.21
+  port: 28190
+  alpn:
+  - networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+  servername: aws.amazon.com
+  tls: true
+  udp: true
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+- name: vmess-1973547979
+  type: vmess
+  server: 142.202.48.87
+  port: 1270
+  alterId: 0
+  cipher: auto
+  network: tcp
+  servername: xmfhlpy.com
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[1256.7ms +/-3ms] vless-1828405282'
+  type: vless
+  server: 45.138.100.248
+  port: 10443
+  udp: true
+  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - 🇺🇸 US-45.86.51.18-0162
+  - 🇺🇸 US-172.111.38.72-0248
+  - 🇺🇸 US-185.230.230.18-0186
+  - 🇺🇸 US-172.111.38.72-0234
+  - 🇺🇸 US-185.230.230.18-0218
+  - '[316.7ms +/-29ms] shadowsocks-1957196934'
+  - REvil53
+  - '[229.0ms +/-0ms] shadowsocks-1875022945'
+  - REvil25 3
+  - hysteria2-2100109746 2
+  - hysteria2-2100109746
+  - hysteria2-2099264741 2
+  - vmess-1973547977
+  - vmess-2095953771 2
+  - vmess-1973560036 2
+  - vmess-2086636222
+  - '[462.5ms +/-35ms] shadowsocks-2049963432'
+  - vmess-1973560036
+  - vmess-1961344299 2
+  - vmess-2019133964 2
+  - '[388.3ms +/-0ms] @i10VPN⁷'
+  - vmess-2095953804 2
+  - '[356.2ms +/-0ms] @Shh_Proxy-New¹⁰'
+  - vmess-2095953771
+  - vmess-1961344299
+  - vmess-2095953804
+  - '[301.8ms +/-3ms] http-172.64.69.89'
+  - NiREvil-4
+  - REvil69 2
+  - '[272.7ms +/-33ms] shadowsocks-2072360305'
+  - vmess-2086636222 2
+  - NiREvil-42
+  - '[252.1ms +/-0ms] shadowsocks-2072374957'
+  - 🇺🇸 US-193.151.163.18-0164
+  - '[253.5ms +/-1ms] @AZARBAYJB1'
+  - vless-1855695735
+  - shadowsocks-1870576149
+  - vmess-1973547979 2
+  - 🇺🇸 US-138.197.89.234-2934
+  - 🇺🇸 US-38.91.100.39-0228
+  - 🇺🇸 US-198.98.53.130-0283
+  - '[451.3ms +/-7ms] shadowsocks-2102970569'
+  - vmess-2095953749
+  - '[259.8ms +/-8ms] shadowsocks-1875023024'
+  - '[283.0ms +/-37ms] shadowsocks-1827146529'
+  - '[413.8ms +/-0ms] 4Mohsen-dbcb64efda'
+  - vless-1880210958
+  - vless-2079605376
+  - vmess-1973547979
+  - '[1256.7ms +/-3ms] vless-1828405282'
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,PROXY

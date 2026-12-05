@@ -1,0 +1,470 @@
+{
+  "mihomo_version": "v1.19.34",
+  "target": "https://www.gstatic.com/generate_204",
+  "timeout_ms": 5000,
+  "input_count": 12848,
+  "mihomo_unloaded_count": 0,
+  "probe_candidate_count": 12848,
+  "first_pass_count": 1715,
+  "first_failed_count": 11133,
+  "stability_shortlist": 150,
+  "stable_3_of_3": 144,
+  "selected_count": 50,
+  "median_latency_ms": {
+    "min": 15,
+    "max": 65
+  },
+  "selected": [
+    {
+      "name": "🇺🇸 US-45.86.51.18-0162",
+      "median_ms": 15,
+      "samples_ms": [
+        14,
+        29,
+        15
+      ]
+    },
+    {
+      "name": "🇺🇸 US-172.111.38.72-0248",
+      "median_ms": 16,
+      "samples_ms": [
+        13,
+        16,
+        29
+      ]
+    },
+    {
+      "name": "🇺🇸 US-185.230.230.18-0186",
+      "median_ms": 17,
+      "samples_ms": [
+        15,
+        17,
+        17
+      ]
+    },
+    {
+      "name": "🇺🇸 US-172.111.38.72-0234",
+      "median_ms": 20,
+      "samples_ms": [
+        16,
+        30,
+        20
+      ]
+    },
+    {
+      "name": "🇺🇸 US-185.230.230.18-0218",
+      "median_ms": 21,
+      "samples_ms": [
+        15,
+        21,
+        26
+      ]
+    },
+    {
+      "name": "[316.7ms +/-29ms] shadowsocks-1957196934",
+      "median_ms": 22,
+      "samples_ms": [
+        13,
+        33,
+        22
+      ]
+    },
+    {
+      "name": "REvil53",
+      "median_ms": 25,
+      "samples_ms": [
+        20,
+        33,
+        25
+      ]
+    },
+    {
+      "name": "[229.0ms +/-0ms] shadowsocks-1875022945",
+      "median_ms": 26,
+      "samples_ms": [
+        15,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "REvil25 3",
+      "median_ms": 28,
+      "samples_ms": [
+        18,
+        28,
+        29
+      ]
+    },
+    {
+      "name": "hysteria2-2100109746 2",
+      "median_ms": 28,
+      "samples_ms": [
+        27,
+        35,
+        28
+      ]
+    },
+    {
+      "name": "hysteria2-2100109746",
+      "median_ms": 29,
+      "samples_ms": [
+        29,
+        27,
+        45
+      ]
+    },
+    {
+      "name": "hysteria2-2099264741 2",
+      "median_ms": 30,
+      "samples_ms": [
+        30,
+        22,
+        44
+      ]
+    },
+    {
+      "name": "vmess-1973547977",
+      "median_ms": 30,
+      "samples_ms": [
+        21,
+        30,
+        48
+      ]
+    },
+    {
+      "name": "vmess-2095953771 2",
+      "median_ms": 32,
+      "samples_ms": [
+        22,
+        32,
+        59
+      ]
+    },
+    {
+      "name": "vmess-1973560036 2",
+      "median_ms": 33,
+      "samples_ms": [
+        19,
+        33,
+        39
+      ]
+    },
+    {
+      "name": "vmess-2086636222",
+      "median_ms": 33,
+      "samples_ms": [
+        23,
+        33,
+        46
+      ]
+    },
+    {
+      "name": "[462.5ms +/-35ms] shadowsocks-2049963432",
+      "median_ms": 34,
+      "samples_ms": [
+        27,
+        34,
+        39
+      ]
+    },
+    {
+      "name": "vmess-1973560036",
+      "median_ms": 34,
+      "samples_ms": [
+        24,
+        42,
+        34
+      ]
+    },
+    {
+      "name": "vmess-1961344299 2",
+      "median_ms": 35,
+      "samples_ms": [
+        22,
+        35,
+        48
+      ]
+    },
+    {
+      "name": "vmess-2019133964 2",
+      "median_ms": 35,
+      "samples_ms": [
+        18,
+        35,
+        45
+      ]
+    },
+    {
+      "name": "[388.3ms +/-0ms] @i10VPN⁷",
+      "median_ms": 36,
+      "samples_ms": [
+        24,
+        36,
+        48
+      ]
+    },
+    {
+      "name": "vmess-2095953804 2",
+      "median_ms": 36,
+      "samples_ms": [
+        25,
+        57,
+        36
+      ]
+    },
+    {
+      "name": "[356.2ms +/-0ms] @Shh_Proxy-New¹⁰",
+      "median_ms": 37,
+      "samples_ms": [
+        37,
+        31,
+        58
+      ]
+    },
+    {
+      "name": "vmess-2095953771",
+      "median_ms": 37,
+      "samples_ms": [
+        22,
+        37,
+        49
+      ]
+    },
+    {
+      "name": "vmess-1961344299",
+      "median_ms": 38,
+      "samples_ms": [
+        23,
+        38,
+        54
+      ]
+    },
+    {
+      "name": "vmess-2095953804",
+      "median_ms": 38,
+      "samples_ms": [
+        24,
+        47,
+        38
+      ]
+    },
+    {
+      "name": "[301.8ms +/-3ms] http-172.64.69.89",
+      "median_ms": 39,
+      "samples_ms": [
+        32,
+        89,
+        39
+      ]
+    },
+    {
+      "name": "NiREvil-4",
+      "median_ms": 40,
+      "samples_ms": [
+        40,
+        60,
+        38
+      ]
+    },
+    {
+      "name": "REvil69 2",
+      "median_ms": 40,
+      "samples_ms": [
+        30,
+        81,
+        40
+      ]
+    },
+    {
+      "name": "[272.7ms +/-33ms] shadowsocks-2072360305",
+      "median_ms": 40,
+      "samples_ms": [
+        40,
+        56,
+        31
+      ]
+    },
+    {
+      "name": "vmess-2086636222 2",
+      "median_ms": 40,
+      "samples_ms": [
+        22,
+        44,
+        40
+      ]
+    },
+    {
+      "name": "NiREvil-42",
+      "median_ms": 43,
+      "samples_ms": [
+        49,
+        43,
+        41
+      ]
+    },
+    {
+      "name": "[252.1ms +/-0ms] shadowsocks-2072374957",
+      "median_ms": 45,
+      "samples_ms": [
+        34,
+        47,
+        45
+      ]
+    },
+    {
+      "name": "🇺🇸 US-193.151.163.18-0164",
+      "median_ms": 51,
+      "samples_ms": [
+        33,
+        80,
+        51
+      ]
+    },
+    {
+      "name": "[253.5ms +/-1ms] @AZARBAYJB1",
+      "median_ms": 52,
+      "samples_ms": [
+        40,
+        73,
+        52
+      ]
+    },
+    {
+      "name": "vless-1855695735",
+      "median_ms": 54,
+      "samples_ms": [
+        77,
+        54,
+        54
+      ]
+    },
+    {
+      "name": "shadowsocks-1870576149",
+      "median_ms": 56,
+      "samples_ms": [
+        47,
+        69,
+        56
+      ]
+    },
+    {
+      "name": "vmess-1973547979 2",
+      "median_ms": 56,
+      "samples_ms": [
+        50,
+        90,
+        56
+      ]
+    },
+    {
+      "name": "🇺🇸 US-138.197.89.234-2934",
+      "median_ms": 56,
+      "samples_ms": [
+        39,
+        83,
+        56
+      ]
+    },
+    {
+      "name": "🇺🇸 US-38.91.100.39-0228",
+      "median_ms": 56,
+      "samples_ms": [
+        46,
+        64,
+        56
+      ]
+    },
+    {
+      "name": "🇺🇸 US-198.98.53.130-0283",
+      "median_ms": 57,
+      "samples_ms": [
+        37,
+        71,
+        57
+      ]
+    },
+    {
+      "name": "[451.3ms +/-7ms] shadowsocks-2102970569",
+      "median_ms": 60,
+      "samples_ms": [
+        35,
+        60,
+        62
+      ]
+    },
+    {
+      "name": "vmess-2095953749",
+      "median_ms": 60,
+      "samples_ms": [
+        47,
+        78,
+        60
+      ]
+    },
+    {
+      "name": "[259.8ms +/-8ms] shadowsocks-1875023024",
+      "median_ms": 61,
+      "samples_ms": [
+        35,
+        68,
+        61
+      ]
+    },
+    {
+      "name": "[283.0ms +/-37ms] shadowsocks-1827146529",
+      "median_ms": 61,
+      "samples_ms": [
+        38,
+        73,
+        61
+      ]
+    },
+    {
+      "name": "[413.8ms +/-0ms] 4Mohsen-dbcb64efda",
+      "median_ms": 61,
+      "samples_ms": [
+        83,
+        46,
+        61
+      ]
+    },
+    {
+      "name": "vless-1880210958",
+      "median_ms": 61,
+      "samples_ms": [
+        66,
+        61,
+        61
+      ]
+    },
+    {
+      "name": "vless-2079605376",
+      "median_ms": 61,
+      "samples_ms": [
+        50,
+        100,
+        61
+      ]
+    },
+    {
+      "name": "vmess-1973547979",
+      "median_ms": 64,
+      "samples_ms": [
+        49,
+        73,
+        64
+      ]
+    },
+    {
+      "name": "[1256.7ms +/-3ms] vless-1828405282",
+      "median_ms": 65,
+      "samples_ms": [
+        46,
+        65,
+        75
+      ]
+    }
+  ],
+  "elapsed_seconds": 262.5
+}
